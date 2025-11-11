@@ -1,0 +1,135 @@
+CROP: Rice
+DURATION: 120
+SEASON: Kharif (Monsoon)
+SOIL: Loamy/Clay
+STAGES: Land prep (0-10), Nursery (10-25), Transplanting (25-30), Tillering (30-60), Panicle (60-90), Flowering (90-110), Harvest (110-120)
+IRRIGATION: Maintain 3-5cm water, Drain 7-10 days before harvest
+FERTILIZER: Basal 60N 30P2O5 30K2O, Top 30N at tillering, 20N at panicle
+TIPS: Use quality seedlings, Control weeds, Watch stem borer
+====
+CROP: Wheat
+DURATION: 110
+SEASON: Rabi
+SOIL: Loamy/Clay
+STAGES: Land prep, Sowing, Tillering, Booting, Flowering, Harvest
+IRRIGATION: Irrigate at tillering and booting, Avoid waterlogging
+FERTILIZER: Basal 60N 40P2O5 30K2O, Top 30N at tillering
+TIPS: Sow timely, Rotate crops, Monitor rust
+====
+CROP: Maize
+DURATION: 100
+SEASON: Kharif/Rabi
+SOIL: Loamy/Sandy
+STAGES: Land prep, Sowing, Vegetative, Tasseling, Grain filling, Harvest
+IRRIGATION: Moist soil for germination, Water at tasseling and grain fill
+FERTILIZER: Basal 70N 50P2O5 50K2O, Top N at V6 and V12
+TIPS: Use hybrid seed, Control borers
+====
+CROP: Cotton
+DURATION: 160
+SEASON: Kharif
+SOIL: Sandy/Loamy
+STAGES: Land prep, Sowing, Vegetative, Square formation, Boll formation, Harvest
+IRRIGATION: Regular irrigation; avoid waterlogging
+FERTILIZER: Basal 60N 40P2O5 50K2O, Top N at veg growth
+TIPS: Monitor bollworms, Use pheromone traps
+====
+CROP: Tomato
+DURATION: 90
+SEASON: Warm
+SOIL: Loamy
+STAGES: Nursery, Transplant, Vegetative, Flowering, Fruit set, Harvest
+IRRIGATION: Keep soil moist, Mulch to conserve moisture
+FERTILIZER: Basal 50N 40P2O5 40K2O, Side dress N at 20-30 DAS
+TIPS: Stake plants, Control blight and whiteflies
+====
+CROP: Onion
+DURATION: 120
+SEASON: Rabi/Kharif
+SOIL: Loamy/Sandy
+STAGES: Land prep, Sowing/Transplant, Bulb formation, Maturity
+IRRIGATION: Moderate watering; reduce near maturity
+FERTILIZER: Balanced NPK as per soil test
+TIPS: Proper spacing, Cure bulbs after harvest
+====
+CROP: Potato
+DURATION: 90
+SEASON: Cool
+SOIL: Loamy/Sandy
+STAGES: Land prep, Sowing/tubers, Vegetative, Tuber bulking, Harvest
+IRRIGATION: Consistent moisture for tuber development
+FERTILIZER: Basal 60N 50P2O5 60K2O
+TIPS: Use disease-free seed tubers, Hill up plants
+====
+CROP: Gram
+DURATION: 90
+SEASON: Rabi
+SOIL: Loamy/Clay
+STAGES: Land prep, Sowing, Vegetative, Flowering, Harvest
+IRRIGATION: Sparse irrigation; drought tolerant
+FERTILIZER: Small N and P as per test; Rhizobium seed treatment
+TIPS: Timely weed control, Use certified seed
+====
+CROP: Groundnut
+DURATION: 110
+SEASON: Kharif
+SOIL: Sandy/Loamy
+STAGES: Land prep, Sowing, Flowering, Pegging, Maturity
+IRRIGATION: Keep soil moist during pegging, Avoid waterlogging
+FERTILIZER: Moderate NPK; Gypsum if needed
+TIPS: Dry pods before storage, Use inoculants
+====
+CROP: Millets
+DURATION: 70
+SEASON: Kharif/Rabi
+SOIL: Sandy/Loamy
+STAGES: Land prep, Sowing, Vegetative, Flowering, Harvest
+IRRIGATION: Low water requirement
+FERTILIZER: Low NPK as per test
+TIPS: Good for dryland farming, Use improved varieties
+====
+CROP: Soybean
+DURATION: 100
+SEASON: Kharif
+SOIL: Loamy
+STAGES: Land prep, Sowing, Vegetative, Flowering, Pod filling, Harvest
+IRRIGATION: Moisture during flowering and pod fill
+FERTILIZER: Balanced NPK; Rhizobium inoculation
+TIPS: Rotate with cereals, Monitor foliar diseases
+====
+CROP: Sunflower
+DURATION: 110
+SEASON: Kharif
+SOIL: Sandy/Loamy
+STAGES: Land prep, Sowing, Vegetative, Flowering, Maturity
+IRRIGATION: Moderate watering; avoid waterlogging
+FERTILIZER: Moderate NPK; Potash for oil quality
+TIPS: Protect from birds, Harvest at correct moisture
+====
+CROP: Barley
+DURATION: 110
+SEASON: Rabi
+SOIL: Loamy/Clay
+STAGES: Land prep, Sowing, Tillering, Flowering, Harvest
+IRRIGATION: Irrigate as per stage; avoid waterlogging
+FERTILIZER: Balanced NPK; small top dress N
+TIPS: Use disease-resistant varieties
+====
+CROP: Sorghum
+DURATION: 120
+SEASON: Kharif/Rabi
+SOIL: Sandy/Loamy
+STAGES: Land prep, Sowing, Vegetative, Flowering, Maturity
+IRRIGATION: Low to moderate water requirement
+FERTILIZER: Low N; Apply P and K per test
+TIPS: Use drought-tolerant varieties
+====
+CROP: Sugarcane
+DURATION: 360
+SEASON: Warm
+SOIL: Loamy/Clay
+STAGES: Planting, Tillering, Grand growth, Maturity
+IRRIGATION: High water requirement; frequent irrigation
+FERTILIZER: Split NPK across stages as per local practice
+TIPS: Plan rotations; Manage ratoon crop
+====

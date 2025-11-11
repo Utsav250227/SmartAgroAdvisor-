@@ -1,0 +1,40 @@
+Report generated: 2025-11-11T22:36:28.8765159
+===== Farm Report =====
+Date: 2025-11-11T22:36:28.873515600
+Location: nagpur
+Weather (expected): Temp: 40.0°C | Humidity: 10% | Rainfall: 400.0mm
+Soil: sandy | N=40.0 P=46.0 K=34.0 pH=6.70
+
+=== Cultivation Plan: Cotton ===
+Duration: 160 days
+Season: Kharif
+Soil: Sandy/Loamy
+
+Stages:
+ - Land prep
+ - Sowing
+ - Vegetative
+ - Square formation
+ - Boll formation
+ - Harvest
+
+Irrigation:
+ - Regular irrigation; avoid waterlogging
+
+Fertilizer Schedule:
+ - Basal 60N 40P2O5 50K2O
+ - Top N at veg growth
+
+Tips:
+ - Monitor bollworms
+ - Use pheromone traps
+
+Fertilizer recommendation: Add 20.0 units N; Add 16.0 units K; 
+
+Tips:
+ - Monitor bollworms
+ - Use pheromone traps
+
+------------------------------
+
+
